@@ -1,0 +1,6 @@
+{
+  "name": "Language Detector",
+  "description": "An interactive, educational machine learning dashboard to train, inspect, and export Python-compatible Naive Bayes character-level language classifiers across 15 global languages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
